@@ -246,20 +246,6 @@ After saving the changes made to the file via pressing the Ctrl+S keys, the dot 
 
 ![Image](http://nextwork.ai/fulfilled_turquoise_beautiful_bear/uploads/aws-devops-vscode_7a1de541)
 
----
-
-## Using nano
-
-### Additional improvements
-
-### Terminal vs IDE
-
-### Verifying my work
-
----
-
----
-
 
 ## Author
 
@@ -268,11 +254,4 @@ After saving the changes made to the file via pressing the Ctrl+S keys, the dot 
 Based in Bremen, Germany. BSc Mathematical Science from the University of the Witwatersrand. 5x AWS Certified (Solutions Architect Professional, Security Specialty, CloudOps Engineer Associate, Solutions Architect Associate, Cloud Practitioner) plus CompTIA Security+.
 
 - **LinkedIn:** [linkedin.com/in/lindokuhle-sithole-bb701b19a](https://www.linkedin.com/in/lindokuhle-sithole-bb701b19a)
-- **GitHub:** [github.com/lindokuhlesithole](https://github.com/lindokuhlesithole)
 - **Email:** sitholelindokuhle371@gmail.com
-
----
-
-<p align="center">
-  <b>Built by <a href="https://www.linkedin.com/in/lindokuhle-sithole-bb701b19a">Lindokuhle Sithole</a> - Cloud Engineer | Cloud DevOps Engineer | Cloud Security Specialist</b>
-</p>
