@@ -106,8 +106,6 @@ The whole development process is going to be carried out through my connection t
 Using the integrated terminal, I am going to set up an SSH connection with my cloud-based server by using my my-keypair.pem key file that will grant me shell access without leaving the code editor. With the help of VS Code, I am going to code, configure files and write my application's files and Java code. The terminal will give me the possibility to install necessary packages such as Java and Maven, compile the application and execute build commands, but the execution environment will still remain on the EC2 instance.
 In simple terms, VS Code becomes a kind of local panel to a remote workstation in the cloud.
 
-![Image](http://nextwork.ai/fulfilled_turquoise_beautiful_bear/uploads/aws-devops-vscode_53d05e68)
-
 ---
 
 ## My first terminal commands
