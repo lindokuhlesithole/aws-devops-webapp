@@ -15,12 +15,7 @@
 
 ---
 
-# Set Up a Web App in the Cloud
-
-**Project Link:** [View Project](http://nextwork.ai/projects/aws-devops-vscode)
-
-**Author:** Lindokuhle Sithole  
-**Email:** sitholelindokuhle371@gmail.com
+<img width="2652" height="812" alt="image" src="https://github.com/user-attachments/assets/ac17a649-2220-43cf-81f0-0ba4f5317632" />
 
 ---
 
